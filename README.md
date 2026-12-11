@@ -197,22 +197,22 @@ The project includes data models for:
 - ## Application Screenshots
 
 ### Login
-![Login](docs/screenshots/login.png)
+![Login](docs/screenshot/login.png)
 
 ### Bus Search
-![Bus Search](docs/screenshots/bus-search.png)
+![Bus Search](docs/screenshot/bus-search.png)
 
 ### Bus Results
-![Bus Results](docs/screenshots/bus-results.png)
+![Bus Results](docs/screenshot/bus-results.png)
 
 ### Seat Selection
-![Seat Selection](docs/screenshots/seat-selection.png)
+![Seat Selection](docs/screenshot/seat-selection.png)
 
 ### Taxi Booking
-![Taxi Booking](docs/screenshots/taxi-booking.png)
+![Taxi Booking](docs/screenshot/taxi-booking.png)
 
 ### Booking Confirmation
-![Booking Confirmation](docs/screenshots/booking-confirmation.png)
+![Booking Confirmation](docs/screenshot/booking-confirmation.png)
 
 ## Future Improvements
 
