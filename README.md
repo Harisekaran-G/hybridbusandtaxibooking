@@ -194,6 +194,25 @@ The project includes data models for:
 - Authentication currently uses demo/mock account data and requires production-grade security improvements.
 - The taxi-only booking flow has documented implementation limitations.
 - This project is an academic prototype, not a production-ready transport booking service.
+- ## Application Screenshots
+
+### Login
+![Login](docs/screenshots/login.png)
+
+### Bus Search
+![Bus Search](docs/screenshots/bus-search.png)
+
+### Bus Results
+![Bus Results](docs/screenshots/bus-results.png)
+
+### Seat Selection
+![Seat Selection](docs/screenshots/seat-selection.png)
+
+### Taxi Booking
+![Taxi Booking](docs/screenshots/taxi-booking.png)
+
+### Booking Confirmation
+![Booking Confirmation](docs/screenshots/booking-confirmation.png)
 
 ## Future Improvements
 
